@@ -1,0 +1,21 @@
+.d1{
+    width: 300px;
+    height:300px;
+    border: 1px solid rgb(30, 34, 255);
+    transition-duration: 1s;
+    transition-timing-function: 1s;
+    transform: translate(50px,100px);
+    rotate: 2deg;
+    /* transform: scaleY(3);
+    transform: skewX(20deg); */
+    /* transition-timing-function: linear;
+    transition: width 2s; */
+}
+.d1:hover{
+    background-color: rgb(94, 255, 234);
+    color: rgb(255, 0, 0);
+    width: 300px;
+    height: 300px;
+    /* font-weight: 700; */
+    
+}
